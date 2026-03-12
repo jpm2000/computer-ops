@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+local/
+output/
+reports/
+inventories/
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.log
