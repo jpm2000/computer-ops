@@ -66,3 +66,24 @@ Monthly:
 1. Review duplicate files with suffixes like `(1)` and `(2)`.
 2. Archive old installers and exports.
 3. Revisit folder names that no longer match their purpose.
+
+## CLI automation mapping
+
+The current CLI automation maps common top-level file types to these destinations:
+
+- installers: `Downloads/_Installers`
+- exports and spreadsheets: `Downloads/_Exports`
+- media and screenshots: `Downloads/_Media`
+- archives: `Downloads/_TempArchive`
+- uncategorized `Desktop` items: `Documents/00_Inbox/Desktop`
+- uncategorized `Downloads` items: `Documents/00_Inbox/Downloads`
+
+This is intentionally conservative. It stages files into inboxes instead of guessing long-term project or area folders.
+
+If you want more specific routing, add local rules in `.local/rules.json` for stable patterns such as:
+
+- receipts or invoices to `Documents/02_Areas/Finance`
+- course PDFs to `Documents/03_Resources`
+- immigration or tax files to a dedicated area folder
+
+Keep those rules local if the keywords themselves would reveal sensitive context.

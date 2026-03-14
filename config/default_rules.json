@@ -1,0 +1,54 @@
+{
+  "rules": [
+    {
+      "name": "desktop_screenshots",
+      "sources": ["Desktop"],
+      "name_startswith": ["screenshot"],
+      "destination": "Downloads/_Media",
+      "reason": "desktop screenshot -> media staging"
+    },
+    {
+      "name": "installers",
+      "extensions": [".app", ".deb", ".dmg", ".msi", ".pkg"],
+      "destination": "Downloads/_Installers",
+      "reason": "installer/package file"
+    },
+    {
+      "name": "exports",
+      "extensions": [".csv", ".json", ".numbers", ".tsv", ".xlsx", ".xml"],
+      "destination": "Downloads/_Exports",
+      "reason": "export/spreadsheet/data file"
+    },
+    {
+      "name": "media",
+      "extensions": [".gif", ".heic", ".jpeg", ".jpg", ".m4a", ".mov", ".mp3", ".mp4", ".png", ".wav", ".webm"],
+      "destination": "Downloads/_Media",
+      "reason": "media file"
+    },
+    {
+      "name": "archives",
+      "extensions": [".7z", ".bz2", ".gz", ".rar", ".tar", ".tgz", ".zip"],
+      "destination": "Downloads/_TempArchive",
+      "reason": "archive/bundle file"
+    },
+    {
+      "name": "desktop_default",
+      "sources": ["Desktop"],
+      "destination": "Documents/00_Inbox/Desktop",
+      "reason": "desktop item -> inbox"
+    },
+    {
+      "name": "downloads_documents",
+      "sources": ["Downloads"],
+      "extensions": ["", ".doc", ".docx", ".key", ".md", ".odt", ".pages", ".pdf", ".ppt", ".pptx", ".rtf", ".txt"],
+      "destination": "Documents/00_Inbox/Downloads",
+      "reason": "downloaded document -> inbox"
+    },
+    {
+      "name": "downloads_default",
+      "sources": ["Downloads"],
+      "destination": "Documents/00_Inbox/Downloads",
+      "reason": "unclassified download -> inbox"
+    }
+  ]
+}
